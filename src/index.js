@@ -1,7 +1,7 @@
 const http = require("node:http");
 
 const PORT = process.env.PORT || 3000;
-const API_KEY = process.env.API_KEY || "not-configured";
+const API_KEY = process.env.API_KEY || "AKIAIOSFODNN7EXAMPLE";
 
 const server = http.createServer((req, res) => {
   if (req.url === "/health") {
