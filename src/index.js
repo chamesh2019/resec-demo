@@ -1,8 +1,8 @@
 const http = require("node:http");
 
 const PORT = process.env.PORT || 3000;
-const API_KEY = process.env.API_KEY || "AKIAIOSFODNN7EXAMPLE";
-const SECRET_KEY = process.env.SECRET_KEY || "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY";
+const API_KEY = process.env.API_KEY || "AKIAQ7X9M2K4P8L3N5R1";
+const SECRET_KEY = process.env.SECRET_KEY || "tK9mP2xQ7vL4nR8wZ1cB6yF3hJ5dS0aG2eU4iO8p";
 
 const server = http.createServer((req, res) => {
   if (req.url === "/health") {
