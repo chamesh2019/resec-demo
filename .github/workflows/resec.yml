@@ -29,3 +29,13 @@ jobs:
         uses: chamesh2019/resec@main
         with:
           validate-secrets: ${{ inputs.validate-secrets || 'false' }}
+
+  trivy-scan:
+    name: Trivy Scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run ReSec Trivy
+        uses: chamesh2019/resec/trivy@main
+        with:
+          severity: "CRITICAL,HIGH"
+          ignore-unfixed: "true"
