@@ -26,7 +26,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run ReSec
-        # Replace <owner> with the GitHub user/org hosting the resec action
-        uses: <owner>/resec@main
+        uses: chamesh2019/resec@main
         with:
           validate-secrets: ${{ inputs.validate-secrets || 'false' }}
