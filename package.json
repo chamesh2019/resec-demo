@@ -1,0 +1,10 @@
+{
+  "name": "resec-demo",
+  "version": "1.0.0",
+  "description": "Demo Node.js project showcasing the ReSec Betterleaks GitHub Action",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "MIT"
+}
